@@ -43,7 +43,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 
 ### hostrequires
 * _Available Since_: `v0.2`
-* _Default Value_: `null`
+* _Default Value_: `[]`
 * _Description_: `Host requirements to pass to linchpin`
 * _Overwrites Default_: ``
 * _Required_: `false`
