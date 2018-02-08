@@ -1,5 +1,5 @@
 # Overview
-The provisioning config file allows the user to override the defaults used by the provisioner to get machines. Some of these are expected to be overwritten, since they are mandatory for the provisioner environment to be set up properly. Others are completely options.
+The provisioning config file allows the user to override the defaults used by the provisioner to get machines. Some of these are expected to be overwritten, since they are mandatory for the provisioner environment to be set up properly. Others are completely optional.
 
 ## Getting a Overwritable ProvisioningConfig
 You can get the config from through the `TestUtils` object, as shown below.
