@@ -1,4 +1,4 @@
-A call into the multiracial-ci-libraries exposes a Host object to the test that calls it. This is the primary mechanism for providing information about the library call back to the caller.
+A call into the multiarch-ci-libraries exposes a Host object to the test that calls it. This is the primary mechanism for providing information about the library call back to the caller.
 
 ## Host Properties
 ### arch
