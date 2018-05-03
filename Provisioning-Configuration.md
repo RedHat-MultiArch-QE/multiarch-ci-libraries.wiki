@@ -20,7 +20,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Provisioner version`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `v0.2`
 
 ### cloudName
 * _Available Since_: `v0.2`
@@ -28,7 +27,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Jenkins kubernetes cloud name`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `openshift`, '*'
 
 ### jobgroup
 * _Available Since_: `v0.2`
@@ -36,7 +34,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Job group for Beaker provisioning.`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `multiarch-qe`, `*`
 
 ### hostrequires
 * _Available Since_: `v0.2`
@@ -44,7 +41,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Host requirements to pass to linchpin`
 * _Required_: `false`
 * _Type_: `List<HashMap>`
-* _Valid Values_: `[]`
 
 ### tenant
 * _Available Since_: `v0.2`
@@ -52,7 +48,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `name of Openshift tenant to pull provisioning image from.`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `redhat-multiarch-qe`, `*`
 
 ### dockerUrl
 * _Available Since_: `v0.2`
@@ -60,7 +55,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `docker url to pull provisioning image from.`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `172.30.1.1:5000`, `[hostname]:[port]`
 
 ### provisioningImage
 * _Available Since_: `v0.2`
@@ -68,7 +62,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `name of provisioning image. Can include tag name.`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `provisioner`, `*`
 
 ### provisioningRepoUrl
 * _Available Since_: `v0.2`
@@ -76,7 +69,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Provisioning repo url`
 * _Required_: `false`
 * _Type_: `String`
-* _Valid Values_: `HTTP(S) URL`, `null`
 
 ### provisioningRepoRef
 * _Available Since_: `v0.2`
@@ -84,7 +76,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Provisioning repo ref`
 * _Required_: `false`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### provisioningWorkspaceDir
 * _Available Since_: `v0.2`
@@ -92,15 +83,13 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `Provisioning workspace location (needed for Linchpin). This can reference a relative path in the above repo or it can reference a relative path that already exists in the current directory`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### krbPrincipalCredentialId
-* _Available Since_: `v0.2`
+* _Available Since_: `v1.0`
 * _Default Value_: `redhat-multiarch-qe-krbprincipal`
 * _Description_: `Id of the the Jenkins credential for the Kerberos principal needed for Beaker authentication.`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `Kerberos Principal`
 
 ### keytabCredentialId
 * _Available Since_: `v0.2`
@@ -108,7 +97,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `ID of Jenkins credential for keytab needed for Beaker authentication.`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### sshPrivKeyCredentialId
 * _Available Since_: `v0.2`
@@ -116,7 +104,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `ID of Jenkins credential for SSH private key to will be copied to provisioned resource. *** This must be the same as what was added to Beaker ***`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### sshPubKeyCredentialId
 * _Available Since_: `v0.2`
@@ -124,7 +111,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `ID of Jenkins credential for SSH public key to will be copied to provisioned resource *** This must be the same as what was added to Beaker ***`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### jenkinsSlaveCredentialId
 * _Available Since_: `v0.2`
@@ -132,8 +118,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Description_: `ID of the Jenkins credential for the username and password used by cinch to connect the provisioned host to the Jenkins master`
 * _Required_: `false`
 * _Type_: `String`
-* _Valid Values_: `*`
-
 
 ### jenkinsMasterUrl
 * _Available Since_: `v0.2`
@@ -142,7 +126,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Overwrites Default_: `env.JENKINS_MASTER_URL`
 * _Required_: `false`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### jswarmExtraArgs
 * _Available Since_: `v0.2`
@@ -151,7 +134,6 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Overwrites Default_: `env.JSWARM_EXTRA_ARGS`
 * _Required_: `false`
 * _Type_: `String`
-* _Valid Values_: `*`
 
 ### runOnSlave
 * _Available Since_: `v0.2`
@@ -169,3 +151,13 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Required_: `true`
 * _Type_: `Boolean`
 * _Valid Values_: `true`, `false`
+
+## Deprecated
+
+### krbPrincipal
+* _Available In Versions_: `v0.2`
+* _Default Value_: `jenkins/multiarch-qe-jenkins.rhev-ci-vms.eng.rdu2.redhat.com`
+* _Description_: `Kerberos principal for Beaker authentication.`
+* _Required_: `true`
+* _Type_: `String`
+* _Valid Values_: `Kerberos Principal`
