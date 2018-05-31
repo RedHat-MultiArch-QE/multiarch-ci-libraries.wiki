@@ -97,3 +97,26 @@ This function has 3 parameters.
 * _Description_: Closure that takes no parameters and wraps your test.
 * _Type_: `Closure`
 
+# Pipeline Steps
+These pipeline steps were added in v1.0 to increase the ease of common functions used alongside the [[Test Template|https://github.com/redhat-multiarch-qe/multiarch-ci-test-template/wiki]].
+
+## archiveOutput
+This step was added in release v1.0 to simplify the archiving of [[ansible|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Ansible-Playbook-Test]] and [[script|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Script-Test]] tests.
+
+This step takes no arguments.
+
+## downloadTests
+This step was adding in release v1.0 to simplify the downloading of [[ansible|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Ansible-Playbook-Test]] and [[script|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Script-Test]] tests.
+
+This step takes no arguments.
+
+## getRPMFromCIMessage
+## getTaskId
+## installBrewPkgs
+
+## runTests
+This step was adding in release v1.0 to simplify the running of [[ansible|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Ansible-Playbook-Test]] and [[script|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Script-Test]] tests.
+
+This step takes two arguments.
+### config
+### host
