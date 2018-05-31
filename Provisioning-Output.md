@@ -72,3 +72,17 @@ A call into the multiarch-ci-libraries exposes a Host object to the test that ca
 * _Description_: `Whether installing Ansible on the host was successful`
 * _Required_: `true`
 * _Type_: `Boolean`
+
+### credentialsInstalled
+* _Available Since_: `v1.0`
+* _Default Value_: `false`
+* _Description_: `Whether installing credentials on the host was successful`
+* _Required_: `true`
+* _Type_: `Boolean`
+
+### rhpkgInstalled
+* _Available Since_: `v1.0`
+* _Default Value_: `false`
+* _Description_: `Whether installing rhpkg on the host was successful`
+* _Required_: `true`
+* _Type_: `Boolean`
