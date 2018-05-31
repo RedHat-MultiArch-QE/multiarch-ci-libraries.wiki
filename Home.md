@@ -111,8 +111,31 @@ This step was adding in release v1.0 to simplify the downloading of [[ansible|ht
 This step takes no arguments.
 
 ## getRPMFromCIMessage
+This step was added in release v1.0 to make it easy to install packages referenced by brew.
+
+It takes 2 parameters.
+### message
+* _Description_: The CI_MESSAGE that was passed to the job.
+* _Type_: `String`
+### arch
+* _Description_: The architecture of the host the packages are being installed on (for builds that have arch specific packages.
+* _Type_: `String`
+
 ## getTaskId
+The step was added in release v1.0 to make it easy to extract the build ID of a brew task.
+
+It takes one parameter.
+### message
+* _Description_: The CI_MESSAGE that was passed to the job.
+* _Type_: `String`
+
 ## installBrewPkgs
+This step was added in release v1.0 to make it easy to install packages from brew via the brew task ID or parsing the CI message.
+
+This step takes one parameter.
+### params
+* _Description_: The params object that was passed to the job.
+* _Type_: `Groovy Object`
 
 ## runTests
 This step was adding in release v1.0 to simplify the running of [[ansible|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Ansible-Playbook-Test]] and [[script|https://github.com/RedHat-MultiArch-QE/multiarch-ci-test-template/wiki/Adding-a-New-Script-Test]] tests.
