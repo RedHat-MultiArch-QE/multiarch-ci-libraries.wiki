@@ -15,10 +15,13 @@ This assumes you'll be supplying the repository name and URL via the job paramet
 ## Getting the Provisioning Config
 Now that you've installed the libraries, the first thing you'll want to do is fetch the ProvioningConfig object. This object and its options are described in the [[Provisioning Configuration]] page.
 
-## The TestUtils.runTest Function
+# TestUtils Functions
+These static functions are available through the TestUtils class.
+
+## TestUtils.runTest
 If you're looking to run a test on a single architecture, you can use the TestUtils.runTest function.
 
-This function has 5 parameters.
+As of release v1.0, this function has 6 parameters. The `postTest` parameter is optional in order to maintain compatibility with previous releases.
 
 ### script
 * _Description_: Usually this is just the "this" object of your test. It gives the library access to pipeline steps such as `sh`.
@@ -41,10 +44,15 @@ This function has 5 parameters.
 * _Description_: Closure that takes a two parameters. The first is of type `com.redhat.multiarch.ci.provisioner.Host`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
-## The TestUtils.runParallelMultiArchTest Function
+### postTest
+* _Description_: Closure that is run after the test. It takes no parameters, and does nothing by default.
+* _Optional_: `true`
+* _Type_: `Closure`
+
+## TestUtils.runParallelMultiArchTest
 If you're looking to run a test on a multiple architectures in parallel, you can use the TestUtils.runParallelMultiArchTest function.
 
-This function has 5 parameters.
+This function has 6 parameters.
 
 ### script
 * _Description_: Usually this is just the "this" object of your test. It gives the library access to pipeline steps such as `sh`.
@@ -66,3 +74,26 @@ This function has 5 parameters.
 ### onTestFailure
 * _Description_: Closure that takes a two parameters. The first is of type `com.redhat.multiarch.ci.provisioner.Host`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
+
+### postTest
+* _Description_: Closure that is run after the individual arch tests. It runs in its own provisioning container. It takes no parameters, and does nothing by default.
+* _Optional_: `true`
+* _Type_: `Closure`
+
+## TestUtils.testWrapper
+If the arch test specific functions don't solve you use case, you can use test wrapper to spin up a provisioning container and run a closure on it. The function is available in release v1.0 and above.
+
+This function has 3 parameters.
+
+### script
+* _Description_: Usually this is just the "this" object of your test. It gives the library access to pipeline steps such as `sh`.
+* _Type_: `WorkflowScript`
+
+### config
+* _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
+* _Type_: `ProvisioningConfig`
+
+### test
+* _Description_: Closure that takes no parameters and wraps your test.
+* _Type_: `Closure`
+
