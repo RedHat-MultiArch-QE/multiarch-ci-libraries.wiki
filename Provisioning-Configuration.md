@@ -98,6 +98,20 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Required_: `true`
 * _Type_: `String`
 
+### krbConfCredentialId
+* _Available Since_: `v1.0`
+* _Default Value_: `redhat-multiarch-qe-krbconf`
+* _Description_: `ID of the Jenkins credential for the krb conf needed for Beaker authentication.`
+* _Required_: `true`
+* _Type_: `String`
+
+### bkrConfCredentialId
+* _Available Since_: `v1.0`
+* _Default Value_: `redhat-multiarch-qe-bkrconf`
+* _Description_: `ID of the Jenkins credential for the bkr conf needed for Beaker authentication.`
+* _Required_: `true`
+* _Type_: `String`
+
 ### sshPrivKeyCredentialId
 * _Available Since_: `v0.2`
 * _Default Value_: `redhat-multiarch-qe-sshprivkey`
@@ -148,6 +162,22 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Available Since_: `v0.2`
 * _Default Value_: `true`
 * _Description_: `Whether Ansible should be installed on the provisioned host.`
+* _Required_: `true`
+* _Type_: `Boolean`
+* _Valid Values_: `true`, `false`
+
+### installCredentials
+* _Available Since_: `v1.0`
+* _Default Value_: `true`
+* _Description_: `Whether the ssh keypair and kerberos keytab should be installed on the provisioned host.`
+* _Required_: `true`
+* _Type_: `Boolean`
+* _Valid Values_: `true`, `false`
+
+### installRhpkg
+* _Available Since_: `v1.0`
+* _Default Value_: `false`
+* _Description_: `Whether rhpkg should be installed on the provisioned host.`
 * _Required_: `true`
 * _Type_: `Boolean`
 * _Valid Values_: `true`, `false`
