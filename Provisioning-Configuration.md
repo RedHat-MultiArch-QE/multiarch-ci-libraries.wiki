@@ -15,7 +15,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 ## Configurable Variables
 ### version
 * _Available Since_: `v0.2`
-* _Default Value_: `v0.2`
+* _Default Value_: `v1.0`
 * _Description_: `Provisioner version`
 * _Required_: `true`
 * _Type_: `String`
