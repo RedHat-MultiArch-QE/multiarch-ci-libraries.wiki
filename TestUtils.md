@@ -2,6 +2,8 @@ These static functions are available through the TestUtils class.
 
 ## TestUtils.runTest
 If you're looking to run a test on a single architecture, you can use the TestUtils.runTest function.
+> **_IMPORTANT NOTE_**  
+> This function is broken in version v1.0. If you are on v1.0, please use [runParallelMultiArchTest](#testutilsrunparallelmultiarchtest) instead.
 
 As of release v1.0, this function has 6 parameters. The `postTest` parameter is optional in order to maintain compatibility with previous releases.
 
