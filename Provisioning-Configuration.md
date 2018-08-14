@@ -174,6 +174,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Valid Values_: `true`, `false`
 
 ### installRhpkg
+> Installing RHPKG requires installCredentials to be true. Also, when calling RHPKG, the default user is pulled from Kerberos, so you may need to override it to match the user whose keys are installed. In the Multi-Arch QE Jenkins environment, this means passing `--user jenkins` to the RHPKG calls.
 * _Available Since_: `v1.0`
 * _Default Value_: `false`
 * _Description_: `Whether rhpkg should be installed on the provisioned host.`
