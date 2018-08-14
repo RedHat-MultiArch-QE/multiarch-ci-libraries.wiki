@@ -64,14 +64,14 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 
 ### provisioningRepoUrl
 * _Available Since_: `v0.2`
-* _Default Value_: `null`
+* _Default Value_: `https://github.com/redhat-multiarch-qe/multiarch-ci-test-template`
 * _Description_: `Provisioning repo url`
 * _Required_: `false`
 * _Type_: `String`
 
 ### provisioningRepoRef
 * _Available Since_: `v0.2`
-* _Default Value_: `null`
+* _Default Value_: `v1.1`
 * _Description_: `Provisioning repo ref`
 * _Required_: `false`
 * _Type_: `String`
