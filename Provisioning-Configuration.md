@@ -71,7 +71,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 
 ### provisioningRepoRef
 * _Available Since_: `v0.2`
-* _Default Value_: `v1.1`
+* _Default Value_: [version](#version)
 * _Description_: `Provisioning repo ref`
 * _Required_: `false`
 * _Type_: `String`
