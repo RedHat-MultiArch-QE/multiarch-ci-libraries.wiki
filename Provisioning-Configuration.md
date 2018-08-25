@@ -29,7 +29,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 
 ### jobgroup
 * _Available Since_: `v0.2`
-* _Default Value_: `multiarch-qe`
+* _Default Value_: `''`
 * _Description_: `Job group for Beaker provisioning.`
 * _Required_: `true`
 * _Type_: `String`
