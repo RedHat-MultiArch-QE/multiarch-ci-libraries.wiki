@@ -1,1 +1,1 @@
-![Provisioning API v1.2.0](https://drive.google.com/open?id=1DhFemeTEnWthJ_Ffc9iFBd4OhC5Idehq)
+[Provisioning API v1.2.0](https://drive.google.com/open?id=1DhFemeTEnWthJ_Ffc9iFBd4OhC5Idehq)
