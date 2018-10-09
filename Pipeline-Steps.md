@@ -11,7 +11,7 @@ This step was adding in release v1.0 to simplify the downloading of [[ansible|ht
 This step takes no arguments.
 
 ## getRPMFromCIMessage
-This step was added in release v1.0 to make it easy to install packages referenced by brew.
+This step was added in release v1.0 to make it easy to install packages referenced by brew. It was removed in release v1.2.0 since the CI messages changed.
 
 It takes 2 parameters.
 ### message
