@@ -1,4 +1,4 @@
-These static functions are available through the MAQEAPI class. In versions of the libraries up to and including `v1.1`, this variable was called `TestUtils`, and the version specification was assumed to be `v1`, so calling `MAQEAPI.v1.runTest` would be `TestUtils.runTest`.
+These static functions are available through the MAQEAPI class. In versions of the libraries up to and including v1.1, this variable was called `TestUtils`, and the version specification was assumed to be `v1`, so calling `MAQEAPI.v1.runTest` would be `TestUtils.runTest`.
 
 # API Version 1
 This encapsulates the functions available and supported throughout the v1.y.z release life-cycle of the multiarch-ci-libraries. 
