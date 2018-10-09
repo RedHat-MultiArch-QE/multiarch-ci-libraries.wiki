@@ -1,6 +1,9 @@
-These static functions are available through the MAQEAPI class.
+These static functions are available through the MAQEAPI class. In versions of the libraries up to and including `v1.1`, this variable was called `TestUtils`, and the version specification was assumed to be `v1`, so calling `MAQEAPI.v1.runTest` would be `TestUtils.runTest`.
 
-## MAQEAPI.runTest
+# API Version 1
+This encapsulates the functions available and supported throughout the v1.y.z release life-cycle of the multiarch-ci-libraries. 
+
+## MAQEAPI.v1.runTest
 If you're looking to run a test on a single architecture, you can use the MAQEAPI.runTest function.
 > **_IMPORTANT NOTE_**  
 > This function is broken in version v1.0. If you are on v1.0, please use [runParallelMultiArchTest](#testutilsrunparallelmultiarchtest) instead.
@@ -33,7 +36,7 @@ As of release v1.0, this function has 6 parameters. The `postTest` parameter is 
 * _Optional_: `true`
 * _Type_: `Closure`
 
-## MAQEAPI.runParallelMultiArchTest
+## MAQEAPI.v1.runParallelMultiArchTest
 If you're looking to run a test on a multiple architectures in parallel, you can use the TestUtils.runParallelMultiArchTest function.
 
 This function has 6 parameters.
@@ -64,7 +67,7 @@ This function has 6 parameters.
 * _Optional_: `true`
 * _Type_: `Closure`
 
-## MAQEAPI.testWrapper
+## MAQEAPI.v1.testWrapper
 If the arch test specific functions don't solve you use case, you can use test wrapper to spin up a provisioning container and run a closure on it. The function is available in release v1.0 and above.
 
 This function has 3 parameters.
