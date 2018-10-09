@@ -1,7 +1,7 @@
 These static functions are available through the MAQEAPI class. In versions of the libraries up to and including v1.1, this variable was called `TestUtils`, and the version specification was assumed to be `v1`, so calling `MAQEAPI.v1.runTest` would be `TestUtils.runTest`.
 
 # API Version 1
-This encapsulates the functions available and supported throughout the v1.y.z release life-cycle of the multiarch-ci-libraries. 
+This encapsulates the functions available and supported throughout the v1.y.z release life-cycle of the multiarch-ci-libraries.
 
 ## MAQEAPI.v1.runTest
 If you're looking to run a test on a single architecture, you can use the MAQEAPI.runTest function.
@@ -27,11 +27,11 @@ As of release v1.0, this function has 6 parameters. The `postTest` parameter is 
 * _Description_: Closure that takes a single parameter of type `com.redhat.multiarch.ci.provisioner.Host` and wraps your test.
 * _Type_: `Closure`
 
-### onTestFailure
+### onFailure
 * _Description_: Closure that takes a two parameters. The first is of type `com.redhat.multiarch.ci.provisioner.Host`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
-### postTest
+### postRun
 * _Description_: Closure that is run after the test. It takes no parameters, and does nothing by default.
 * _Optional_: `true`
 * _Type_: `Closure`
@@ -58,11 +58,11 @@ This function has 6 parameters.
 * _Description_: Closure that takes a single parameter of type `com.redhat.multiarch.ci.provisioner.Host` and wraps your test.
 * _Type_: `Closure`
 
-### onTestFailure
+### onFailure
 * _Description_: Closure that takes a two parameters. The first is of type `com.redhat.multiarch.ci.provisioner.Host`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
-### postTest
+### postRun
 * _Description_: Closure that is run after the individual arch tests. It runs in its own provisioning container. It takes no parameters, and does nothing by default.
 * _Optional_: `true`
 * _Type_: `Closure`
