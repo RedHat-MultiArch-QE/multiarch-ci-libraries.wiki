@@ -3,6 +3,13 @@ These static functions are available through the MAQEAPI class. In versions of t
 # API Version 1
 This encapsulates the functions available and supported throughout the v1.y.z release life-cycle of the multiarch-ci-libraries.
 
+## MAQEAPI.v1.getProvisioningConfig
+This function serves as the main way to get a provisioning configuration that will be used in the other API functions. The function has been available since v1.0.
+
+### script
+* _Description_: Usually this is just the "this" object of your test. This captures the params and environment variable defaults.
+* _Type_: `WorkflowScript`
+
 ## MAQEAPI.v1.runTest
 If you're looking to run a test on a single architecture, you can use the MAQEAPI.runTest function.
 > **_IMPORTANT NOTE_**  
@@ -21,14 +28,14 @@ As of release v1.0, this function has 6 parameters. The `postTest` parameter is 
 
 ### config
 * _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
-* _Type_: `com.redhat.multiarch.ci.provisioner.ProvisioningConfig`
+* _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
-* _Description_: Closure that takes a single parameter of type `com.redhat.multiarch.ci.provisioner.Host` and wraps your test.
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
 * _Type_: `Closure`
 
 ### onFailure
-* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.multiarch.ci.provisioner.Host`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
 ### postRun
@@ -52,14 +59,14 @@ This function has 6 parameters.
 
 ### config
 * _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
-* _Type_: `com.redhat.multiarch.ci.provisioner.ProvisioningConfig`
+* _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
-* _Description_: Closure that takes a single parameter of type `com.redhat.multiarch.ci.provisioner.Host` and wraps your test.
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
 * _Type_: `Closure`
 
 ### onFailure
-* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.multiarch.ci.provisioner.Host`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
 ### postRun
@@ -78,8 +85,64 @@ This function has 3 parameters.
 
 ### config
 * _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
-* _Type_: `com.redhat.multiarch.ci.provisioner.ProvisioningConfig`
+* _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
 * _Description_: Closure that takes no parameters and wraps your test.
+* _Type_: `Closure`
+
+## MAQEAPI.v1.runTest
+Version `v1.2.0` adds a new way to define your target host. If you're looking to run a test on a single architecture, you can now use the MAQEAPI.runTest function. This function has 6 parameters. The `postTest` parameter is optional to align with the other runTest functions.
+
+### script
+* _Description_: Usually this is just the "this" object of your test. It gives the library access to pipeline steps such as `sh`.
+* _Type_: `WorkflowScript`
+
+### target
+* _Description_: Specifies the aspects of the [[TargetHost]] to provision.
+* _Type_: `TargetHost`
+
+### config
+* _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
+* _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
+
+### test
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
+* _Type_: `Closure`
+
+### onFailure
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Type_: `Closure`
+
+### postRun
+* _Description_: Closure that is run after the test. It takes no parameters, and does nothing by default.
+* _Optional_: `true`
+* _Type_: `Closure`
+
+## MAQEAPI.v1.runTest
+Version `v1.2.0` adds a new way to define a list of target hosts. If you're looking to run a test on several single hosts with differing configuration such as architecture, you can use the new version of the MAQEAPI.runTest function. This function has 6 parameters. The `postTest` parameter is optional to align with the other runTest functions.
+
+### script
+* _Description_: Usually this is just the "this" object of your test. It gives the library access to pipeline steps such as `sh`.
+* _Type_: `WorkflowScript`
+
+### targets
+* _Description_: A list of the [[TargetHost]] objects to provision.
+* _Type_: `List<TargetHost>`
+
+### config
+* _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
+* _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
+
+### test
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
+* _Type_: `Closure`
+
+### onFailure
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Type_: `Closure`
+
+### postRun
+* _Description_: Closure that is run after the test. It takes no parameters, and does nothing by default.
+* _Optional_: `true`
 * _Type_: `Closure`
