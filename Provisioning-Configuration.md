@@ -1,9 +1,9 @@
 The provisioning config file allows the user to override the defaults used by the provisioner to get machines. Some of these are expected to be overwritten, since they are mandatory for the provisioner environment to be set up properly. Others are completely optional.
 
 ## Getting a Overwritable ProvisioningConfig
-You can get the config from through the `TestUtils` object, as shown below.
+You can get the config from through the `MAQEAPI` object, as shown below.
 ```
-def config = TestUtils.getProvisioningConfig(this)
+def config = MAQEAPI.v1.getProvisioningConfig(this)
 ```
 For here, you can overwrite the variable as follows.
 ```
