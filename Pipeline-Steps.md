@@ -43,7 +43,7 @@ This step was adding in release v1.0 to simplify the running of [[ansible|https:
 This step takes two arguments.
 ### config
 * _Description_: The ProvisioningConfig object. See [[Provisioning Configuration]]
-* _Type_: `com.redhat.multiarch.ci.provisioner.ProvisioningConfig`
+* _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 ### host
 * _Description_: The provisioned host object. See [[Provisioning Output]]
-* _Type_: `com.redhat.multiarch.ci.provisioner.Host`
+* _Type_: `com.redhat.ci.hosts.ProvisionedHost`
