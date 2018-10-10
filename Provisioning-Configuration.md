@@ -148,14 +148,13 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Required_: `false`
 * _Type_: `String`
 
-### runOnSlave
-* _Available Since_: `v0.2`
-* _Default Value_: `true`
-* _Description_: `Whether the closure should be run on directly on the provisioned host.`
-* _Overwrites Default_: ``
+### mode
+* _Available Since_: `v1.2.0`
+* _Default Value_: `SSH`
+* _Description_: `How Jenkins should connect to the provisioned host. Replaces runOnSlave.`
 * _Required_: `true`
-* _Type_: `Boolean`
-* _Valid Values_: `true`, `false`
+* _Type_: `String`
+* _Valid Values_: `SSH`, `JNLP`
 
 ### installAnsible
 * _Available Since_: `v0.2`
@@ -191,3 +190,12 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Required_: `true`
 * _Type_: `String`
 * _Valid Values_: `Kerberos Principal`
+
+### runOnSlave
+* _Available In Versions_: `v0.2` to `v1.2.0`
+* _Default Value_: `true`
+* _Description_: `Whether the closure should be run on directly on the provisioned host.`
+* _Overwrites Default_: ``
+* _Required_: `true`
+* _Type_: `Boolean`
+* _Valid Values_: `true`, `false`
