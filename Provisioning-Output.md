@@ -1,6 +1,6 @@
 A call into the multiarch-ci-libraries exposes a ProvisionedHost object to the test that calls it. This is the primary mechanism for providing information about the library call back to the caller.
 
-## ProvisionedHost Properties
+## ProvisionedHost
 ### id
 * _Available Since_: `v1.2.0`
 * _Default Value_: `UUID.randomUUID()`
