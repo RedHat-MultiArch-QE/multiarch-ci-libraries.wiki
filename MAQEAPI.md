@@ -31,11 +31,11 @@ As of release v1.0, this function has 6 parameters. The `postTest` parameter is 
 * _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
-* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.hosts.ProvisionedHost` and wraps your test.
 * _Type_: `Closure`
 
 ### onFailure
-* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.hosts.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
 ### postRun
@@ -62,11 +62,11 @@ This function has 6 parameters.
 * _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
-* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.hosts.ProvisionedHost` and wraps your test.
 * _Type_: `Closure`
 
 ### onFailure
-* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.hosts.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
 ### postRun
@@ -107,11 +107,11 @@ Version `v1.2.0` adds a new way to define your target host. If you're looking to
 * _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
-* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.hosts.ProvisionedHost` and wraps your test.
 * _Type_: `Closure`
 
 ### onFailure
-* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.hosts.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
 ### postRun
@@ -135,11 +135,11 @@ Version `v1.2.0` adds a new way to define a list of target hosts. If you're look
 * _Type_: `com.redhat.ci.provisioner.ProvisioningConfig`
 
 ### test
-* _Description_: Closure that takes a single parameter of type `com.redhat.ci.provisioner.ProvisionedHost` and wraps your test.
+* _Description_: Closure that takes a single parameter of type `com.redhat.ci.hosts.ProvisionedHost` and wraps your test.
 * _Type_: `Closure`
 
 ### onFailure
-* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.provisioner.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
+* _Description_: Closure that takes a two parameters. The first is of type `com.redhat.ci.hosts.ProvisionedHost`, and the second is of type `Exception`. This is called in the situation that your test closure fails.
 * _Type_: `Closure`
 
 ### postRun
