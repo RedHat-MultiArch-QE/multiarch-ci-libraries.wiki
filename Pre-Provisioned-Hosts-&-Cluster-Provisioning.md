@@ -1,7 +1,8 @@
 One of the key goals of the Multi-Arch CI Libraries is providing users with the flexibility to be able to request the hosts you need in order to complete your testing needs.
 
 ## Pre-Provisioned Hosts
-A pre-provisioned host is one that is ready to use for your testing out of the box. This may or not be pre-connected to your Jenkins master. Depending on the connection protocol, it still may be necessary to run cinch to connect to this host. If your testing strategy currently relies on pre-provisioned hosts, you can override specific parameters in [[TargetHost]] to run your tests on it. *Note* it is assumed that this can be connected to via SSH using the same credentials as a host provisioned from Beaker.
+A pre-provisioned host is one that is ready to use for your testing out of the box. This may or not be pre-connected to your Jenkins master. Depending on the connection protocol, it still may be necessary to run cinch to connect to this host. If your testing strategy currently relies on pre-provisioned hosts, you can override specific parameters in [[TargetHost]] to run your tests on it. 
+> It is assumed that this can be connected to via SSH using the same credentials as a host provisioned from Beaker.
 
 The first step to working with a preprovisioned host is to get and new TargetHost and override three key parameters: `hostname`, `arch`, and `provisioner`.
 ```
