@@ -15,7 +15,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 ## Configurable Variables
 ### version
 * _Available Since_: `v0.2`
-* _Default Value_: `v1.1`
+* _Default Value_: `v1.2.1`
 * _Description_: `Provisioner version`
 * _Required_: `true`
 * _Type_: `String`
@@ -64,7 +64,7 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 
 ### provisioningRepoUrl
 * _Available Since_: `v0.2`
-* _Default Value_: `https://github.com/redhat-multiarch-qe/multiarch-ci-test-template`
+* _Default Value_: `https://github.com/redhat-multiarch-qe/multiarch-ci-libraries'`
 * _Description_: `Provisioning repo url`
 * _Required_: `false`
 * _Type_: `String`
@@ -80,6 +80,27 @@ A few of these variables have an _Overwrites Default_ variable that can be used 
 * _Available Since_: `v0.2`
 * _Default Value_: `workspace`
 * _Description_: `Provisioning workspace location (needed for Linchpin). This can reference a relative path in the above repo or it can reference a relative path that already exists in the current directory`
+* _Required_: `true`
+* _Type_: `String`
+
+### hostTypePriority
+* _Available Since_: `v1.2.0`
+* _Default Value_: `[]`
+* _Description_: `The default priority order for provisioning host types. Empty array means that no order is specified.`
+* _Required_: `true`
+* _Type_: `String`
+
+### providerPriority
+* _Available Since_: `v1.2.0`
+* _Default Value_: `[]`
+* _Description_: `The default priority order for provisioning provider types. Empty array means that no order is specified.`
+* _Required_: `true`
+* _Type_: `String`
+
+### provisionerPriority
+* _Available Since_: `v1.2.0`
+* _Default Value_: `[]`
+* _Description_: `The default priority order for provisioner types. Empty array means that no order is specified.`
 * _Required_: `true`
 * _Type_: `String`
 
