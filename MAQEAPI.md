@@ -146,3 +146,10 @@ Version `v1.2.0` adds a new way to define a list of target hosts. If you're look
 * _Description_: Closure that is run after the test. It takes no parameters, and does nothing by default.
 * _Optional_: `true`
 * _Type_: `Closure`
+
+## MAQEAPI.v1.newTargetHost
+Version `v1.2.1` adds a wrapper for the TargetHost constructor. An issue with Jenkins has been preventing dynamically loaded shared libraries for being able to call library object constructors, so this gets around this limitation.
+
+### map
+* _Description_: A map containing the keys and values of a [TargetHost](#TargetHost) object.
+* _Type_: `Map`
