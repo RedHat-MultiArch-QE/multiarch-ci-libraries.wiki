@@ -151,5 +151,5 @@ Version `v1.2.0` adds a new way to define a list of target hosts. If you're look
 Version `v1.2.1` adds a wrapper for the TargetHost constructor. An issue with Jenkins has been preventing dynamically loaded shared libraries for being able to call library object constructors, so this gets around this limitation.
 
 ### map
-* _Description_: A map containing the keys and values of a [TargetHost](#TargetHost) object.
+* _Description_: A map containing the keys and values of a [[TargetHost]] object.
 * _Type_: `Map`
