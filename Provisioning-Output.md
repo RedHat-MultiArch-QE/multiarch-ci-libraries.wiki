@@ -9,14 +9,6 @@ A call into the multiarch-ci-libraries exposes a ProvisionedHost object to the t
 * _Type_: `String`
 * _Valid Values_: `Any valid ID.`
 
-### hostname
-* _Available Since_: `v1.2.0`
-* _Default Value_: `null`
-* _Description_: `Name of the host`
-* _Required_: `true`
-* _Type_: `String`
-* _Valid Values_: Domain Name / IP
-
 ### arch
 * _Available Since_: `v0.2`
 * _Default Value_: `null`
@@ -25,13 +17,37 @@ A call into the multiarch-ci-libraries exposes a ProvisionedHost object to the t
 * _Type_: `String`
 * _Valid Values_: `x86_64`,`ppc64le`,`aarch64`,`s390x`
 
-### type
+### distro
+* _Available Since_: `v1.2.1`
+* _Default Value_: `null`
+* _Description_: `OS distro type`
+* _Required_: `false`
+* _Type_: `String`
+* _Valid Values_: `RHEL-7.6`, `RHEL-ALT-7.4`, etc
+
+### variant
+* _Available Since_: `v1.2.1`
+* _Default Value_: `null`
+* _Description_: `OS variant type`
+* _Required_: `false`
+* _Type_: `String`
+* _Valid Values_: `Server`, `Workstation`, `Client`, `ComputeNode`
+
+### hostname
 * _Available Since_: `v1.2.0`
+* _Default Value_: `null`
+* _Description_: `Name of the host`
+* _Required_: `true`
+* _Type_: `String`
+* _Valid Values_: Domain Name / IP
+
+### type
+* _Available Since_: `v1.2.1`
 * _Default Value_: `null`
 * _Description_: `Host type specification`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `BAREMETAL`,`VM`,`CONTAINER`
+* _Valid Values_: `BAREMETAL`,`VM`,`CONTAINER`, `UNKNOWN`
 
 ### typePriority
 * _Available Since_: `v1.2.0`
@@ -42,12 +58,12 @@ A call into the multiarch-ci-libraries exposes a ProvisionedHost object to the t
 * _Valid Values_: List of the following strings: `BAREMETAL`,`VM`,`CONTAINER`
 
 ### provider
-* _Available Since_: `v1.2.0`
+* _Available Since_: `v1.2.1`
 * _Default Value_: `null`
 * _Description_: `Selected provider type`
 * _Required_: `true`
 * _Type_: `String`
-* _Valid Values_: `OPENSHIFT`,`OPENSTACK`,`DUFFY`, `BEAKER`, `AWS`, `KUBEVIRT`
+* _Valid Values_: `OPENSHIFT`,`OPENSTACK`,`DUFFY`, `BEAKER`, `AWS`, `KUBEVIRT`, `UNKNOWN`
 
 ### providerPriority
 * _Available Since_: `v1.2.0`
@@ -176,3 +192,12 @@ A call into the multiarch-ci-libraries exposes a ProvisionedHost object to the t
 * _Description_: `Full path to the inventory file`
 * _Required_: `true`
 * _Type_: `String`
+
+### type
+* _Deprecated In_: `v1.2.1`
+* _Available Since_: `v1.2.0`
+* _Default Value_: `null`
+* _Description_: `Host type specification`
+* _Required_: `true`
+* _Type_: `String`
+* _Valid Values_: `BAREMETAL`,`VM`,`CONTAINER`
