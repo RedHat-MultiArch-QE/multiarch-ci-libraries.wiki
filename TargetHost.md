@@ -137,6 +137,22 @@ The TargetHost object allows you to specify the properties and provisioning cont
 * _Type_: `String`
 * _Valid Values_: `String parameters for a shell script`
 
+### remoteUser
+* _Available Since_: `v1.2.2`
+* _Default Value_: `root`
+* _Description_: `Username used to connect to the remote host in SSH mode.`
+* _Required_: `false`
+* _Type_: `String`
+* _Valid Values_: `Valid string username`
+
+### inventoryVars
+* _Available Since_: `v1.2.2`
+* _Default Value_: `[:]`
+* _Description_: `A map of variable names to values that get set for the TargetHost in the inventory file.`
+* _Required_: `false`
+* _Type_: `Map`
+* _Valid Values_: `A map of names to values, which are usually of type String.`
+
 ## Deprecated
 ### type
 * _Deprecated In_: `v1.2.1`
